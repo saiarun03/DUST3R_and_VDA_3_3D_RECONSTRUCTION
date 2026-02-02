@@ -1,0 +1,16 @@
+# temp / cache
+/tmp/
+*.pth
+*.safetensors
+
+# python
+__pycache__/
+*.pyc
+
+# envs
+.conda/
+.env/
+
+# OS / editor
+.vscode/
+.DS_Store
